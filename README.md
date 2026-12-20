@@ -1,6 +1,6 @@
 # k-vector-bezier
 
-K1449 · 贝塞尔曲线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1449 · 贝塞尔曲线 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 二次贝塞尔曲线 De Casteljau 定点求值器，验证参数 t 属于 [0,1000] 且采样点严格位于控制点凸包内。
 
@@ -11,7 +11,7 @@ K1449 · 贝塞尔曲线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vector_bezier;`：
 
 ```sh
-k add kense-labs/k-vector-bezier --version "^0.1.0"
+k add kense-labs/k-vector-bezier --version "^0.1.1"
 k lock
 k audit
 ```
