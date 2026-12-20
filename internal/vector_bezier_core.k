@@ -1,4 +1,4 @@
-namespace core;
+namespace vector_bezier_core;
 
 import std;
 

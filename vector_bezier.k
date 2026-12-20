@@ -1,7 +1,7 @@
 namespace vector_bezier;
 
 import std;
-import .internal.core;
+import .internal.vector_bezier_core;
 
 struct QuadBezier {
     x0:      i64 = 0,
@@ -33,7 +33,7 @@ fn sample_curve(req: QuadBezier&) -> CurvePoint {
     return CurvePoint {
         ok: true,
         rc: 0,
-        x:  core::quad_bezier(req.x0, req.x1, req.x2, req.t_milli),
-        y:  core::quad_bezier(req.y0, req.y1, req.y2, req.t_milli),
+        x:  vector_bezier_core::quad_bezier(req.x0, req.x1, req.x2, req.t_milli),
+        y:  vector_bezier_core::quad_bezier(req.y0, req.y1, req.y2, req.t_milli),
     };
 }
