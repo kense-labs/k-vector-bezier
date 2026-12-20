@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 二次贝塞尔曲线 De Casteljau 定点求值器，验证参数 t 属于 [0,1000] 且采样点严格位于控制点凸包内。",
+  "domain": "参数 t(-100..1100)与控制点坐标共 24 组贝塞尔曲线验证。",
+  "mutant": [
+    "    if req.t_milli < 0 || req.t_milli > 1000 {",
+    "    if req.t_milli < 0 || req.t_milli > 1200 {"
+  ]
+}
