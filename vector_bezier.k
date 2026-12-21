@@ -20,13 +20,13 @@ struct CurvePoint {
     y:  i64  = 0,
 }
 
-fn bezier_diagnostic(rc: i64) -> const u8[:] {
+inline fn bezier_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "parameter_t_out_of_range"; }
     return "unknown_error";
 }
 
-fn sample_curve(req: QuadBezier&) -> CurvePoint {
+inline fn sample_curve(req: QuadBezier&) -> CurvePoint {
     if req.t_milli < 0 || req.t_milli > 1000 {
         return CurvePoint { ok: false, rc: 1, .. };
     }
